@@ -1,4 +1,6 @@
 # AURA: Autonomous Unsupervised Feature-Tracking for Real-Time Deep-Space Navigation
+*This README file obeys the writing rules of [ASD-STE100](https://en.wikipedia.org/wiki/Simplified_Technical_English).*
+
 AURA is a deterministic embedded vision framework for real-time edge computing, autonomous surface feature extraction, and adaptive telemetry in deep-space conditions.
 
 ![AURA Concept Infographic](https://raw.githubusercontent.com/techn0man1ac/AURA/refs/heads/main/Img/AURA_Simple_Idea.png)
