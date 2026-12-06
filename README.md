@@ -252,6 +252,8 @@ You can open the environment directly at:
 * **Configurable Spatial Filtering:** You can adjust block dimensions, stride lengths, and mathematical scaling factors to see the entropy and heatmap output immediately.
 * **Deterministic Logic Verification:** You can examine how hardware limits and fixed-point optimizations operate in real-world conditions before flight compilation.
 
+https://www.youtube.com/shorts/gKMWbWaEmZ0
+
 ---
 
 # 🗺️ AURA Development Roadmap
